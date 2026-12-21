@@ -1,6 +1,6 @@
 # Ghi chú tiếp tục — Cổng lớp 2C1
 
-Cập nhật: 20/12/2026
+Cập nhật: 21/12/2026
 
 ## Mục tiêu đã thống nhất
 
@@ -8,7 +8,7 @@ Cập nhật: 20/12/2026
 
 - Frontend static deploy trên **Vercel**.
 - **Supabase** làm database/backend dùng chung.
-- Giáo viên đăng nhập bằng email (dự kiến Supabase Auth/magic link).
+- Chỉ có **một tài khoản giáo viên duy nhất, là admin**, đăng nhập bằng tài khoản/mật khẩu riêng (dự kiến Supabase Auth); không cần hỗ trợ nhiều giáo viên.
 - Phụ huynh **không cần tạo tài khoản riêng**: mở link của thông báo, nhập mã học sinh và họ tên bố/mẹ để xác minh, xem và gửi phản hồi.
 - Phản hồi từ điện thoại phụ huynh phải được lưu trên database chung để giáo viên xem được.
 
@@ -22,6 +22,10 @@ Project: `M:\Vs Code\Cô Vân Thông báo`
 - Đã đổi localStorage key sang `co_van_2c1_v2` và thêm migrate dữ liệu key cũ `co_van_8a2_v2`; `ensureDB` đổi `className` 8A2 thành 2C1.
 - Kiểm tra cú pháp `node --check` cho sáu JS file thành công sau các sửa đổi trước đó.
 - Kiểm thử core trước đó đạt: xác thực bố/mẹ, gửi phản hồi và khóa gửi lần hai, thống kê, phát hiện trùng, xử lý bảng điểm.
+- (21/12/2026) Tách route theo vai trò giao diện: URL gốc chạy dashboard giáo viên; URL có `?p=<token>` chạy `CVParent.render` trực tiếp trong layout riêng, không dựng shell/menu dashboard giáo viên. Bỏ mục cổng phụ huynh khỏi menu giáo viên.
+- (21/12/2026) Sửa lỗi trắng trang: `CVTeacher.render()` còn tham chiếu `parentToken` đã xóa; bỏ tham chiếu cũ. `C.loadDB()` giờ bắt lỗi truy cập `localStorage` và fallback sang DB demo trong phiên (khi mở file `file://` bị browser chặn storage thì thay đổi sẽ không lưu bền).
+- Đã kiểm tra `node --check` cho `js/core.js`, `js/app.js`, `js/teacher.js`; giả lập khởi động route gốc và `?p=bad` đều render (root dashboard / parent invalid-token page). Chưa kiểm tra trực quan browser thật.
+
 - Bản hiện vẫn là demo localStorage, chưa có Supabase/Vercel backend; link hiện tại không đồng bộ phản hồi giữa thiết bị.
 
 ## Quyết định kỹ thuật cho bản online
@@ -45,7 +49,8 @@ Lưu ý: liên kết có thể hết hạn. Khi tiếp tục, trước tiên ki�
 ## Việc cần làm tiếp theo (theo thứ tự)
 
 0. (Đã xong 21/12/2026) Token công khai cho từng thông báo + sinh mã QR ngay sau khi tạo, nút "QR / link" trong danh sách, in QR, copy link; cổng phụ huynh nhận `?p=<token>` và báo lỗi khi link không hợp lệ (`js/qr.js`, `js/vendor/qrcode.js`). Lưu ý: dữ liệu vẫn ở localStorage nên phụ huynh dùng thiết bị khác chưa thấy dữ liệu cho tới khi nối Supabase.
-1. Xác minh Supabase connection Active.
+1. (Đã làm 21/12/2026, chờ kiểm tra browser/deploy) Tách giao diện teacher/parent: URL gốc → dashboard teacher; `?p=<token>` → cổng parent riêng. Không coi đây là bảo mật xác thực — dashboard hiện chưa có login, dữ liệu chưa backend.
+2. Xác minh Supabase connection Active.
 2. Liệt kê project hiện có; hỏi/chọn project phù hợp hoặc tạo project mới nếu cần. Chờ DB healthy.
 3. Kiểm tra schema hiện hữu trước khi thay đổi.
 4. Thiết kế và review schema cho lớp, học sinh, phụ huynh, thông báo, response/change request; cân nhắc grades JSONB hoặc bảng riêng. Thêm RLS, teacher ownership, public tokens đủ entropy/expiry, unique response constraint, RPC an toàn và giới hạn tần suất.
