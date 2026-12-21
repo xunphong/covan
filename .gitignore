@@ -1,0 +1,23 @@
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (nếu sau này thêm tooling)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Vercel CLI
+.vercel/
+
+# Biến môi trường & bí mật — KHÔNG bao giờ commit
+.env
+.env.*
+*.local
+
+# Dữ liệu nhạy cảm (backup JSON lịch sử lớp, ảnh học sinh...)
+*.backup.json
+backup/
+archive-export/
