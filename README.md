@@ -12,6 +12,8 @@
 index.html                 Điểm vào ứng dụng
 css/styles.css             Giao diện
 js/core.js                 Nghiệp vụ thuần (chạy được cả trong Node để test)
+js/qr.js                   Sinh link công khai + ảnh QR cho từng thông báo
+js/vendor/qrcode.js        Thư viện qrcode-generator 1.4.4 (MIT), chạy offline
 js/excel.js                Nhập/xuất CSV học sinh
 js/report.js               Xuất báo cáo PNG / in PDF
 js/teacher.js              Giao diện giáo viên

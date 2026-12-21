@@ -1,0 +1,1 @@
+(function(g){'use strict';function link(token){let u=new URL(g.location.href);u.search='';u.hash='';u.searchParams.set('p',token);return u.toString()}function data(text){if(!g.qrcode)throw new Error('Thiếu thư viện QR');let qr=g.qrcode(0,'M');qr.addData(text,'Byte');qr.make();return qr.createDataURL(6,4)}g.CVQR={link,data}})(window);

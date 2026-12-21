@@ -44,6 +44,7 @@ Lưu ý: liên kết có thể hết hạn. Khi tiếp tục, trước tiên ki�
 
 ## Việc cần làm tiếp theo (theo thứ tự)
 
+0. (Đã xong 21/12/2026) Token công khai cho từng thông báo + sinh mã QR ngay sau khi tạo, nút "QR / link" trong danh sách, in QR, copy link; cổng phụ huynh nhận `?p=<token>` và báo lỗi khi link không hợp lệ (`js/qr.js`, `js/vendor/qrcode.js`). Lưu ý: dữ liệu vẫn ở localStorage nên phụ huynh dùng thiết bị khác chưa thấy dữ liệu cho tới khi nối Supabase.
 1. Xác minh Supabase connection Active.
 2. Liệt kê project hiện có; hỏi/chọn project phù hợp hoặc tạo project mới nếu cần. Chờ DB healthy.
 3. Kiểm tra schema hiện hữu trước khi thay đổi.
