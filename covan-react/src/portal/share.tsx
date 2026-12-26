@@ -189,9 +189,9 @@ export function Report({ db, notice }: { db: DB; notice: Notice | null }) {
     <div className="flex items-start justify-between gap-2"><div><b>{notice.title}</b><p className="text-sm text-muted-foreground">{notice.content}</p></div><span className="rounded-full bg-primary/10 px-2 py-1 text-xs font-bold">{s.responded}/{s.total} phản hồi</span></div>
     <div className="flex h-3 overflow-hidden rounded-full bg-muted"><span className="bg-green-600" style={{ width: `${pct(s.agree)}%` }} /><span className="bg-red-400" style={{ width: `${pct(s.disagree)}%` }} /><span className="bg-amber-400" style={{ width: `${pct(s.other)}%` }} /></div>
     <div className="flex flex-wrap gap-3 text-xs text-muted-foreground"><span><b>{s.agree}</b> {notice.agreeLabel}</span><span><b>{s.disagree}</b> {notice.disagreeLabel}</span><span><b>{s.other}</b> Ý kiến khác</span><span><b>{s.pending}</b> Chưa phản hồi</span></div>
-    <div className="overflow-x-auto"><table className="w-full min-w-[500px] text-sm"><thead><tr className="border-b text-left text-xs uppercase text-muted-foreground"><th className="p-2">Học sinh</th><th>Trả lời</th><th>Ý kiến</th><th>Thời gian</th></tr></thead><tbody>
-      {s.responses.map((x) => <tr key={x.student.id} className="border-b"><td className="p-2">{x.student.fullName}</td><td>{Ops.responseChoiceLabel(notice, x.response.choice)}</td><td>{x.response.comment || "—"}</td><td>{fmtDateTimeVN(x.response.submittedAt)}</td></tr>)}
-    </tbody></table></div>
+    <table className="w-full border-collapse text-sm"><thead><tr className="border-b text-left text-xs uppercase text-muted-foreground"><th className="p-2">Học sinh</th><th>Trả lời</th><th className="hidden p-2 sm:table-cell">Ý kiến</th><th className="hidden p-2 sm:table-cell">Thời gian</th></tr></thead><tbody>
+      {s.responses.map((x) => <tr key={x.student.id} className="border-b align-top"><td className="p-2 break-words">{x.student.fullName}</td><td>{Ops.responseChoiceLabel(notice, x.response.choice)}</td><td className="hidden p-2 break-words sm:table-cell">{x.response.comment || "—"}</td><td className="hidden p-2 whitespace-nowrap sm:table-cell">{fmtDateTimeVN(x.response.submittedAt)}</td></tr>)}
+    </tbody></table>
   </div>;
 }
 

@@ -19,7 +19,8 @@ import { Shell, type View } from "@/portal/shell";
 type Modal = { kind: "notice" | "student" | "homework" | "homework-preview" | "report" | "qr" | "import" | null; id?: string };
 
 export default function Portal() {
-  const [db, setDb] = useState<DB>(() => loadDB());
+  const [db, setDb] = useState<DB | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
   const [view, setView] = useState<View>("home");
   const [filter, setFilter] = useState("");
   const [noticeType, setNoticeType] = useState<"poll" | "info">("poll");
@@ -32,10 +33,23 @@ export default function Portal() {
   const [confirmBox, setConfirmBox] = useState<{ title: string; description: string; confirmLabel: string; tone: "danger" | "warning"; onConfirm: () => void } | null>(null);
   useEffect(() => { if (toast) { const id = window.setTimeout(() => setToast(""), 2400); return () => window.clearTimeout(id); } }, [toast]);
   const notify = (s: string) => setToast(s);
-  const commit = (fn: (d: DB) => void) => { const draft = structuredClone(db); fn(draft); setDb(draft); saveDB(draft); };
-  const open = (kind: NonNullable<Modal["kind"]>, id?: string) => { if (kind === "notice") setNoticeType(id ? Ops.noticeById(db, id)?.type ?? "poll" : "poll"); setModal({ kind, id }); };
+  useEffect(() => {
+    let mounted = true;
+    loadDB().then((d) => { if (mounted) { setDb(d); setIsLoading(false); } }).catch(() => { if (mounted) { setIsLoading(false); } });
+    return () => { mounted = false; };
+  }, []);
+  const commit = (fn: (d: DB) => void) => { if (!db) return; const draft = structuredClone(db); fn(draft); setDb(draft); void saveDB(draft); };
+  const open = (kind: NonNullable<Modal["kind"]>, id?: string) => { if (kind === "notice") setNoticeType(id ? Ops.noticeById(db!, id)?.type ?? "poll" : "poll"); setModal({ kind, id }); };
   const close = () => setModal({ kind: null });
   const logout = () => { sessionStorage.removeItem("cv_teacher_session"); setTeacher(false); setRole(""); setView("home"); };
+
+  if (isLoading || !db) {
+    return (
+      <main className="flex min-h-screen flex-col items-center justify-center bg-background">
+        <p className="text-muted-foreground">Đang tải cổng lớp…</p>
+      </main>
+    );
+  }
   if (publicToken) return <ParentPortal db={db} token={publicToken} commit={commit} notify={notify} />;
   if (!teacher) {
     if (role === "teacher") return <TeacherLogin onBack={() => setRole("")} onSuccess={() => { sessionStorage.setItem("cv_teacher_session", "1"); setTeacher(true); }} />;
@@ -53,7 +67,6 @@ export default function Portal() {
   };
 
   const dialogTitle = modal.kind === "notice" ? `${modal.id ? "Sửa thông báo" : "Tạo thông báo"}${noticeType === "poll" ? " / Lấy ý kiến" : ""}` : modal.kind === "student" ? (modal.id ? "Cập nhật học sinh" : "Thêm học sinh") : modal.kind === "homework" ? (modal.id ? "Sửa phiếu bài tập" : "Tạo phiếu bài tập") : modal.kind === "homework-preview" ? "Xem trước bài tập" : modal.kind === "report" ? "Báo cáo kết quả" : modal.kind === "qr" ? "Mã QR phụ huynh" : "Nhập danh sách học sinh (CSV)";
-
   return <>
     <Shell db={db} view={view} onView={(v) => { setView(v); setFilter(""); }} onLogout={logout} onCreate={(kind) => open(kind)}>
       {view === "home" && <HomeView db={db} onView={() => setView("notices")} />}

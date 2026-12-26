@@ -1,6 +1,6 @@
 # Ghi chú tiếp tục — Cổng lớp 2C1
 
-Cập nhật: 21/12/2026
+Cập nhật: 26/12/2026
 
 ## Mục tiêu đã thống nhất
 
@@ -43,6 +43,27 @@ Project: `M:\Vs Code\Cô Vân Thông báo`
 
 - Bản hiện vẫn là demo localStorage, chưa có Supabase/Vercel backend; link hiện tại không đồng bộ phản hồi giữa thiết bị.
 
+## Cập nhật 26/12/2026
+
+- Đã deploy thành công bản React lên **https://covan-black.vercel.app/** (HTTP 200, tiêu đề "Cổng giáo viên — Cô Vân", JS tải được).
+  - Nguyên nhân lỗi 404 trước đó: Vercel build ở gốc repo (không có `index.html`), trong khi app nằm ở `covan-react/`.
+  - Cách sửa: thêm `vercel.json` ở gốc repo với `installCommand: npm --prefix covan-react install`, `buildCommand: npm --prefix covan-react run build`, `outputDirectory: covan-react/dist`, `framework: null`. Đã commit `779451e` và push lên GitHub `main`; Vercel tự deploy lại mỗi lần push `main`.
+  - Lưu ý: project Vercel `covan-black` không nằm trong tài khoản Vercel đang kết nối qua tích hợp (chỉ có `todo-cua-phong`), nên không xem/sửa được setting project bằng API; sửa qua repo là cách đang dùng.
+- Code `covan-react/` đã được git theo dõi và push lên GitHub `xunphong/covan` (nhánh `main`).
+- Các cập nhật UI lớn đã làm trong bản React (đều đã build thành công bằng `npm run build`):
+  - Bỏ hoàn toàn tính năng điểm số (kiểu dữ liệu, hàm, nút, hộp thoại, migration xóa `grades` cũ).
+  - Đổi tên "Cổng lớp 2C1" thành "Cổng giáo viên" (topbar và `index.html`).
+  - Cổng phụ huynh: đăng nhập SĐT nhớ trên thiết bị (`localStorage` khóa `co_van_2c1_parent`), bỏ nút "Đổi"; menu 4 tab màu theo kiểu giáo viên (Thông báo, Bài tập hôm nay, Lịch sử bài tập, Lịch sử phản hồi); thông báo cần phản hồi thu gọn, có nút "Xem" + X, xong thì chuyển vào lịch sử.
+  - Bài tập hôm nay tách khỏi lịch sử; lịch sử bài tập và lịch sử phản hồi đều dạng bảng gọn (STT, Ngày, nội dung, nút Xem), chia mốc Hôm qua / Tuần này / Tuần trước / Tháng này / Tháng trước / các tháng cũ; hạn nộp hiện đỏ; cột phụ tự ẩn trên điện thoại để không phải kéo ngang.
+  - Nhắc nhở bài tập dùng màu xanh lá; thẻ bài tập hôm nay có hộp thoại xem chi tiết.
+  - Ô ngày chọn lịch tiếng Việt tự làm (`src/portal/date-input.tsx`), ô nhập dạng viên thuốc.
+  - Hộp thoại xác nhận của ứng dụng thay cho `window.confirm` (`src/portal/confirm-dialog.tsx`): xóa bài tập/học sinh/thông báo, cảnh báo trùng học sinh, xác nhận khi nhập CSV thay danh sách.
+  - Vùng tải file CSV nổi bật: khung viền nét đứt xanh, bấm hoặc kéo thả file.
+- **Dữ liệu vẫn chỉ lưu cục bộ trong trình duyệt** (`localStorage`, khóa `co_van_2c1_v2`), **chưa** nối Supabase. Vì vậy bản online chưa dùng chung dữ liệu được: máy cô Vân và điện thoại phụ huynh mỗi bên một bản riêng; xóa dữ liệu trình duyệt là mất; phản hồi phụ huynh không về máy cô. Đã báo người dùng; đang chờ quyết định có thêm Supabase hay không (tài khoản Supabase hiện có project `study-tracker-em` (inactive) và `Todo cua Phong` (active), chưa có project cho lớp).
+- Chưa kiểm tra trực quan trong browser các thay đổi UI mới nhất (bảng lịch sử, hộp thoại xác nhận, vùng tải CSV).
+- (27/12/2026) Tối ưu điện thoại: bỏ bàn phím số ở cổng phụ huynh (chỉ dùng bàn phím số của điện thoại), giảm viền ở màn đăng nhập (ô nhập nền xám nhạt, bỏ khung ghi chú/viền nhãn), sửa lỗi tabs cổng phụ huynh bị ẩn trên điện thoại (2 hàng 4 tab), bảng học sinh/bài tập của giáo viên thành thẻ gọn trên điện thoại, bảng báo cáo ẩn cột phụ trên điện thoại. Build và xem thử 390px/1280px đạt.
+- (27/12/2026) Chuẩn bị Supabase: đã sửa `supabase/migrations/001_initial.sql` (ID dạng text cho khớp mã `hs_/nt_/ph_/rp_`, policy đúng cú pháp, tạm mở quyền anon), `db.ts` chỉ gửi phần thay đổi thay vì xóa sạch bảng, tự đẩy dữ liệu máy lên nếu bảng trống; thêm `@supabase/supabase-js` vào `covan-react/package.json`. Project đích `senumolysexdfoluaefi` (co-van-tieu-hoc) không thuộc tài khoản Supabase đang kết nối nên CHƯA chạy migration và CHƯA đặt biến môi trường trên Vercel; vì vậy bản online vẫn lưu localStorage. Cần: chạy SQL migration trên dashboard Supabase, đặt `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY` trên Vercel rồi deploy lại.
+
 ## Quyết định kỹ thuật cho bản online
 
 - Không để Supabase `service_role` key trong trình duyệt.
@@ -80,11 +101,11 @@ Lưu ý: liên kết có thể hết hạn. Khi tiếp tục, trước tiên ki�
 
 ## Những việc chưa hoàn thành / không được giả định
 
-- Chưa tạo hoặc kết nối Supabase project cụ thể.
+- Chưa tạo hoặc kết nối Supabase project cụ thể cho lớp; **đây là việc quan trọng nhất còn lại** nếu muốn dùng thật cho phụ huynh.
 - Chưa có schema/RLS/RPC thật.
 - Chưa refactor code sang async Supabase.
 - Chưa thêm đăng nhập giáo viên hoặc link thông báo.
-- Chưa deploy lên Vercel; cần repository/đăng nhập Vercel và cấu hình dự án.
+- (Đã xong 26/12/2026) Đã deploy lên Vercel tại https://covan-black.vercel.app/ qua `vercel.json` ở gốc repo.
 - Chưa kiểm thử trực quan trên browser.
 - `covan-react/`: chưa chạy `npm run build`, chưa kiểm thử responsive (mobile), chưa đồng bộ giao diện màn giáo viên và icon Font Awesome sang Lucide; chưa đưa `covan-react/` vào git.
 - CSV mới được hỗ trợ; `.xlsx` chưa hỗ trợ.
@@ -92,4 +113,4 @@ Lưu ý: liên kết có thể hết hạn. Khi tiếp tục, trước tiên ki�
 
 ## Hướng mở đầu phiên tiếp theo
 
-Mở project tại `M:\Vs Code\Cô Vân Thông báo`, đọc file này trước, rồi kiểm tra Supabase connection. Tiếp tục từ bước 1; không cần hỏi lại lựa chọn kiến trúc đã chốt. Nếu cần chọn project, xác nhận project đích với người dùng trước khi tạo/chạy migration.
+Mở project tại `M:\Vs Code\Cô Vân Thông báo`, đọc file này trước. Bản React đã chạy online tại https://covan-black.vercel.app/ (push lên `main` là Vercel tự deploy). Việc lớn tiếp theo: hỏi người dùng có thêm Supabase để lưu dữ liệu dùng chung không; nếu có, tạo/chọn project đích (xác nhận với người dùng trước khi tạo/chạy migration), rồi làm schema + RLS + RPC + adapter Supabase thay cho `localStorage` ở `covan-react/src/lib/db.ts`. Lưu ý thêm khóa kết nối Supabase lên Vercel (hiện không sửa được setting project `covan-black` qua tích hợp Vercel đang kết nối; có thể phải làm qua biến môi trường trên dashboard hoặc dùng project Vercel mới).

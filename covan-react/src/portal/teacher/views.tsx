@@ -31,7 +31,7 @@ function NoticeRow({ db, n, onEdit, onReport, onQR, onDelete }: Omit<NoticeProps
         <p className="mt-1 text-sm text-muted-foreground">{n.content}</p>
         <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground"><span>{fmtDateVN(n.createdAt.slice(0, 10))}</span>{n.dueDate && <span>· Hạn {fmtDateVN(n.dueDate)}</span>}{s && <span>· {s.responded}/{s.total} đã phản hồi</span>}</div>
       </div>
-      <div className="flex flex-wrap gap-2"><Button size="sm" variant="secondary" onClick={() => onQR(n.id)}>QR / link</Button>{n.type === "poll" && <Button size="sm" variant="secondary" onClick={() => onReport(n.id)}>Kết quả</Button>}<Button size="sm" variant="secondary" onClick={() => onEdit(n.id)}><Fa icon={faPenToSquare} size={15} /> Sửa</Button><Button size="sm" variant="destructive" onClick={() => onDelete(n.id)}><Fa icon={faTrashCan} size={15} /> Xóa</Button></div>
+      <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap"><Button size="sm" variant="secondary" onClick={() => onQR(n.id)}>QR / link</Button>{n.type === "poll" && <Button size="sm" variant="secondary" onClick={() => onReport(n.id)}>Kết quả</Button>}<Button size="sm" variant="secondary" onClick={() => onEdit(n.id)}><Fa icon={faPenToSquare} size={15} /> Sửa</Button><Button size="sm" variant="destructive" onClick={() => onDelete(n.id)}><Fa icon={faTrashCan} size={15} /> Xóa</Button></div>
     </div>
     {s && <div className="mt-3 border-t pt-3"><PollBar agree={s.agree} disagree={s.disagree} other={s.other} responded={s.responded} /></div>}
   </div>;
@@ -42,7 +42,23 @@ type StudentProps = { db: DB; students: Student[]; filter: string; setFilter: (v
 export function StudentsView({ db, students, filter, setFilter, onEdit, onDelete, onExport, onImport }: StudentProps) {
   return <>
     <PageHead eyebrow="DANH SÁCH LỚP" title={`Học sinh lớp ${db.className}`} desc="Thông tin, chức vụ và liên hệ phụ huynh."><Button variant="secondary" onClick={onImport}><SolidUploadIcon size={16} className="text-emerald-700" /> Nhập CSV</Button><Button variant="secondary" onClick={onExport}><SolidDownloadIcon size={16} className="text-slate-600" /> Xuất CSV</Button></PageHead>
-    <Card><CardHeader><Search value={filter} onChange={setFilter} placeholder="Tìm tên, mã, chức vụ..." /></CardHeader><CardContent className="overflow-x-auto">
+    <Card><CardHeader><Search value={filter} onChange={setFilter} placeholder="Tìm tên, mã, chức vụ..." /></CardHeader><CardContent>
+      {/* Điện thoại: danh sách thẻ gọn, không phải kéo ngang. */}
+      <div className="grid gap-2.5 sm:hidden">
+        {students.map((s) => { const f = Ops.getParent(db, s.id, "father"), m = Ops.getParent(db, s.id, "mother"); return <div key={s.id} className="rounded-2xl border p-3.5">
+          <div className="flex items-start gap-3">
+            <Avatar name={s.fullName} photo={s.photo} size="md" />
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-2"><b className="break-words">{s.fullName}</b><StatusBadge tone={s.role && s.role !== "Học sinh" ? "pink" : "gray"}>{s.role || "Học sinh"}</StatusBadge></div>
+              <div className="mt-0.5 flex flex-wrap gap-x-2 text-xs text-muted-foreground"><span>{s.code || "—"}</span>{fmtDateVN(s.dob) && <span>· Sinh {fmtDateVN(s.dob)}</span>}</div>
+              <p className="mt-1.5 text-xs text-muted-foreground"><span>Bố: <b className="font-medium text-foreground">{f?.fullName || "—"}</b></span> · <span>Mẹ: <b className="font-medium text-foreground">{m?.fullName || "—"}</b></span></p>
+              <div className="mt-2.5 flex gap-2"><Button size="sm" variant="secondary" onClick={() => onEdit(s.id)}>Sửa</Button><Button size="sm" variant="destructive" onClick={() => onDelete(s.id)}>Xóa</Button></div>
+            </div>
+          </div>
+        </div>; })}
+        {!students.length && <p className="p-6 text-center text-sm text-muted-foreground">Không tìm thấy học sinh.</p>}
+      </div>
+      <div className="hidden overflow-x-auto sm:block">
       <table className="w-full min-w-[600px] border-collapse text-sm"><thead><tr className="border-b text-left text-xs uppercase text-muted-foreground"><th className="p-2">Học sinh</th><th>Ngày sinh</th><th>Chức vụ</th><th>Phụ huynh</th><th>Thao tác</th></tr></thead><tbody>
         {students.map((s) => { const f = Ops.getParent(db, s.id, "father"), m = Ops.getParent(db, s.id, "mother"); return <tr key={s.id} className="border-b transition hover:bg-muted/40">
           <td className="p-2"><div className="flex items-center gap-2.5"><Avatar name={s.fullName} photo={s.photo} size="md" /><div><b>{s.fullName}</b><small className="block text-muted-foreground">{s.code}</small></div></div></td>
@@ -50,6 +66,7 @@ export function StudentsView({ db, students, filter, setFilter, onEdit, onDelete
           <td className="flex flex-wrap gap-2 p-2"><Button size="sm" variant="secondary" onClick={() => onEdit(s.id)}>Sửa</Button><Button size="sm" variant="destructive" onClick={() => onDelete(s.id)}>Xóa</Button></td></tr>; })}
         {!students.length && <tr><td colSpan={5} className="p-6 text-center text-muted-foreground">Không tìm thấy học sinh.</td></tr>}
       </tbody></table>
+      </div>
     </CardContent></Card>
   </>;
 }

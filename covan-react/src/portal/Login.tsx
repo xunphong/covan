@@ -98,7 +98,7 @@ export function TeacherLogin({ onBack, onSuccess }: { onBack: () => void; onSucc
             </div>
           </div>
           {error && (
-            <p role="alert" className="rounded-2xl border border-[#f6aea9] bg-[#fce8e6] px-4 py-2.5 text-sm text-[#a50e0e]">{error}</p>
+            <p role="alert" className="rounded-2xl border-0 bg-[#fce8e6] px-4 py-2.5 text-sm text-[#a50e0e]">{error}</p>
           )}
           <LoaderButton type="submit" busy={busy} busyLabel="Đang đăng nhập..." className="login-google-submit mt-1 h-12 text-base font-medium">Vào trang quản lý</LoaderButton>
         </form>

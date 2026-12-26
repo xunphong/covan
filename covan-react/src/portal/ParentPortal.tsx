@@ -9,11 +9,9 @@ import { contentToHtml } from "@/lib/rich-text";
 import { faBell, faCircleCheck, faClipboardList, faClockRotateLeft, faEye, faPenToSquare, faUsers, faXmark } from "@fortawesome/free-solid-svg-icons";
 import { Tabs, TabsList, TabsTrigger } from "@/components/motion/tabs";
 import { Fa } from "@/portal/fa";
-import { SolidInfoIcon } from "@/components/icons/solid/info";
 import { SolidSecureIcon } from "@/components/icons/solid/secure";
 import { SolidVerifiedIcon } from "@/components/icons/solid/verified";
 import { Avatar, StatusBadge } from "@/portal/ui";
-import { Keypad } from "@/components/motion/keypad";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { LoaderButton, useBusy } from "@/portal/loader-button";
 import { ParentContact } from "@/portal/parent-contact";
@@ -99,12 +97,6 @@ export default function ParentPortal({ db, token, commit, notify }: Props) {
 
   const viewResponse = viewNotice && student ? Ops.responseOf(db, viewNotice.id, student.id) : null;
   const formatPhone = (p: string) => [p.slice(0, 4), p.slice(4, 7), p.slice(7)].filter(Boolean).join(" ");
-  const pressKey = (k: string) => {
-    setError("");
-    if (k === "delete") { setPhone((p) => p.slice(0, -1)); return; }
-    if (!/^[0-9]$/.test(k)) return;
-    setPhone((p) => (p.length >= 11 ? p : p + k));
-  };
 
   const verify = (e: FormEvent) => {
     e.preventDefault();
@@ -113,21 +105,6 @@ export default function ParentPortal({ db, token, commit, notify }: Props) {
       if (r.ok) { setStudent(r.student); setError(""); } else setError(r.message);
     });
   };
-
-  // Gõ số bằng bàn phím máy tính, phím Backspace để xóa; giữ nút bấm trên màn hình cho điện thoại.
-  useEffect(() => {
-    if (student) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.isComposing) return;
-      const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (e.key.length === 1 && e.key >= "0" && e.key <= "9") { e.preventDefault(); pressKey(e.key); return; }
-      if (e.key === "Backspace" || e.key === "Delete") { e.preventDefault(); pressKey("delete"); }
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [student]);
 
   const send = (n: Notice) => {
     const c = choice[n.id];
@@ -201,16 +178,16 @@ export default function ParentPortal({ db, token, commit, notify }: Props) {
                     setError("");
                     setPhone(digits);
                   }}
+                  type="tel"
                   inputMode="numeric"
                   autoComplete="tel"
                   aria-label="Số điện thoại bố hoặc mẹ"
-                  placeholder="Bấm số hoặc gõ bằng bàn phím"
-                  className="w-full bg-transparent text-center font-medium tracking-wider outline-none placeholder:text-sm placeholder:font-normal placeholder:tracking-normal placeholder:text-muted-foreground"
+                  placeholder="Nhập số điện thoại"
+                  className="w-full bg-transparent text-center font-medium tracking-wider outline-none placeholder:text-base placeholder:font-normal placeholder:tracking-normal placeholder:text-muted-foreground"
                 />
               </div>
             </div>
-            <Keypad layout="number" variant="circle" size="sm" onKeyPress={pressKey} onDeleteLongPress={() => { setPhone(""); setError(""); }} className="py-1" />
-            <p className="parent-google-hint flex items-start gap-2 p-3.5 text-xs"><SolidInfoIcon size={16} className="mt-0.5 shrink-0 text-[#5f6368]" /><span>{error || "Bấm số trên bàn phím hoặc gõ trực tiếp bằng bàn phím máy tính. Chỉ cần số của bố hoặc mẹ khớp với danh sách lớp."}</span></p>
+            {error && <p role="alert" className="parent-google-error text-sm">{error}</p>}
             <LoaderButton type="submit" busy={verifyBusy.busy} busyLabel="Đang kiểm tra..." className="parent-google-button h-12 text-base">Xác nhận</LoaderButton>
           </form>
         </CardContent></Card>

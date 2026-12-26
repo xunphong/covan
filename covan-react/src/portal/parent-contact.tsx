@@ -39,7 +39,7 @@ export function ParentContact({ db, student }: { db: DB; student: Student }) {
       >
         <Avatar name={representative.fullName} size="sm" />
         <span className="min-w-0 truncate text-sm">
-          <span className="text-muted-foreground">Phụ huynh đại diện · </span>
+          <span className="hidden text-muted-foreground sm:inline">Phụ huynh đại diện · </span>
           <b className="font-semibold">{representative.fullName}</b>
         </span>
         <motion.span
