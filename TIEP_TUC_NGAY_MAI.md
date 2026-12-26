@@ -25,6 +25,21 @@ Project: `M:\Vs Code\Cô Vân Thông báo`
 - (21/12/2026) Tách route theo vai trò giao diện: URL gốc chạy dashboard giáo viên; URL có `?p=<token>` chạy `CVParent.render` trực tiếp trong layout riêng, không dựng shell/menu dashboard giáo viên. Bỏ mục cổng phụ huynh khỏi menu giáo viên.
 - (21/12/2026) Sửa lỗi trắng trang: `CVTeacher.render()` còn tham chiếu `parentToken` đã xóa; bỏ tham chiếu cũ. `C.loadDB()` giờ bắt lỗi truy cập `localStorage` và fallback sang DB demo trong phiên (khi mở file `file://` bị browser chặn storage thì thay đổi sẽ không lưu bền).
 - Đã kiểm tra `node --check` cho `js/core.js`, `js/app.js`, `js/teacher.js`; giả lập khởi động route gốc và `?p=bad` đều render (root dashboard / parent invalid-token page). Chưa kiểm tra trực quan browser thật.
+- (21/12/2026) Đổi theme sang bảng xanh ổi/hồng (`css/theme-guava.css`, commit `533e51e`, Inter font trong `index.html`).
+- (21/12/2026) Phiếu bài tập (`homeworkSheetHTML` trong `js/teacher.js`) đã chuyển mã màu cứng sang bảng theme: nền, viền, chữ, header gradient, sticker SVG; `.hw-preview` trong `theme-guava.css` cũng đổi nền sang `#f2faf0`. Chưa đổi `js/parent.js`, `js/report.js` và `css/styles.css` (vẫn còn palette xanh dương cũ; theme-guava phải ghi đè). Chưa kiểm tra trực quan browser.
+
+- Bản React mới nằm trong `covan-react/` (Vite + React + Tailwind v4, chưa được git theo dõi). Cổng vai trò và cổng phụ huynh đã được làm lại theo hướng Canva, chi tiết:
+  - `src/portal/Login.tsx` — `RoleChooser`: bỏ nhãn "Cổng lớp 2C1 · Cô Vân", hai thẻ trắng viền mỏng (Giáo viên / Phụ huynh), icon Lucide (`GraduationCap`, `HeartHandshake`, `ArrowRight`), nền lavender có gradient mềm. Logic `onPick("teacher" | "parent")` không đổi.
+  - `src/portal/Login.tsx` — `TeacherLogin`: nút "Vào trang quản lý" dùng `LoaderButton` + `useBusy(600)` (spinner, khóa bấm lặp, nhãn "Đang đăng nhập..."). Đã gỡ import `Button`, `PastelBackground` không còn dùng.
+  - `src/portal/ParentPortal.tsx` — bố cục kiểu Canva: nền lavender, tiêu đề căn giữa có nhãn "🌿 Cổng phụ huynh · Lớp {className}", thẻ bo 28px nền trắng (biến `panel`), ô số điện thoại nền lavender, nút "Xác nhận" màu teal `#0f766e`. Logic xác minh, hộp thoại xác nhận và yêu cầu chỉnh sửa không đổi.
+  - Kiểm tra: `tsc -b --noEmit` trả về EXIT=0 ở lần chạy sau khi đổi icon Lucide và sau khi gỡ import không dùng. Lần chạy sau khi bỏ nhãn "Cổng lớp" chưa đọc được kết quả, nên cần chạy lại. Chưa chạy `npm run build`.
+  - Chưa xác nhận trên browser: người dùng đã xem ảnh chụp màn hình, nhưng chưa có vòng kiểm tra responsive mobile và độ tương phản đầy đủ.
+  - (cập nhật icon) Đã chuẩn hóa icon của `covan-react/src` về **Lucide**: thay icon điều hướng, hành động, trạng thái, form, dialog, keypad, bảng/dropdown/color picker/sortable list; bỏ sticker trang trí khỏi menu/thẻ/tiêu đề và thay các ký tự icon tự chế bằng Lucide phù hợp. Giữ các icon có ý nghĩa chức năng (sửa/xóa/xem/copy/nhập-xuất/chevron/đăng xuất/hiện mật khẩu...). Đã xóa `src/portal/fa.tsx` và `src/components/icons/sticker/` sau khi không còn tham chiếu.
+  - Đã gỡ `@fortawesome/fontawesome-svg-core`, `@fortawesome/free-solid-svg-icons`, `@fortawesome/react-fontawesome` khỏi `package.json` và lockfile. Không còn import Font Awesome trong `src` (thư mục `.backup-components-motion/` vẫn chứa bản backup cũ, không thuộc build).
+  - (cập nhật beUI Icons) Đã chạy `npx beui-icons list solid` để đối chiếu tên; CLI không có một số tên người dùng đưa. Đã cài icon free: `home`, `messages`, `add`, `upload`, `download`, `alerts`, `lock`, `phone`, `info`, `secure`, `verified` vào `src/components/icons/solid/` và thay một số vị trí phù hợp: menu/logo, tạo thông báo/thêm mới, nhập-xuất CSV, thống kê thông báo/phản hồi, mật khẩu, liên hệ phụ huynh, xác minh/hướng dẫn/xác nhận.
+  - Các icon còn lại chưa đổi sang beUI vì CLI báo cần license: `book-open`, `users`, `clipboard-check`, `search`, `delete`, `edit`, `visible`, `file`, `clipboard`, `bell-ring`. Trong đó `bell`, `message`, `graduation-cap`, `plus`, `clipboard-list`, `file-text`, `eye`, `pencil`, `trash` không tồn tại đúng tên đã yêu cầu; cần chọn tên tương đương từ `npx beui-icons list solid` hoặc có license.
+  - Kiểm tra: `npm run build` thành công (exit 0). Vite vẫn cảnh báo chunk chính minified khoảng 681 kB vượt ngưỡng 500 kB; build không thất bại. Chưa tối ưu code splitting.
+  - Rủi ro: thông tin đăng nhập giáo viên (`adminvan` / `1234567890`) đang hardcode trong client (`Login.tsx`). Chỉ là kiểm tra phía client, không phải bảo mật. Phải chuyển sang Supabase Auth trước khi deploy công khai (mục 7 bên dưới).
 
 - Bản hiện vẫn là demo localStorage, chưa có Supabase/Vercel backend; link hiện tại không đồng bộ phản hồi giữa thiết bị.
 
@@ -71,6 +86,7 @@ Lưu ý: liên kết có thể hết hạn. Khi tiếp tục, trước tiên ki�
 - Chưa thêm đăng nhập giáo viên hoặc link thông báo.
 - Chưa deploy lên Vercel; cần repository/đăng nhập Vercel và cấu hình dự án.
 - Chưa kiểm thử trực quan trên browser.
+- `covan-react/`: chưa chạy `npm run build`, chưa kiểm thử responsive (mobile), chưa đồng bộ giao diện màn giáo viên và icon Font Awesome sang Lucide; chưa đưa `covan-react/` vào git.
 - CSV mới được hỗ trợ; `.xlsx` chưa hỗ trợ.
 - Một số phần UI cũ còn hạn chế: xử lý yêu cầu chỉnh sửa chưa có đủ luồng giáo viên; PNG/PDF cần kiểm tra browser.
 

@@ -1,0 +1,757 @@
+npm notice run covan-react@0.0.0 dev
+npm notice run vite --host 127.0.0.1
+[2m9:21:54 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:21:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:21:59 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:22:01 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:22:04 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:22:06 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Unterminated JSX contents. (233:17)
+
+[0m [90m 231 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 232 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 233 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m                  [31m[1m^[22m[31m
+ [90m 234 |[31m   )[33m;[31m
+ [90m 235 |[31m }
+ [90m 236 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:233:17
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxReadToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7252:20)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7578:12)
+      at TypeScriptParserMixin.getTokenFromCode (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14073:11)
+      at TypeScriptParserMixin.nextToken (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2601:10)
+      at TypeScriptParserMixin.next (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2509:10)
+      at TypeScriptParserMixin.eat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:2513:12)
+      at TypeScriptParserMixin.expect (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3789:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7484:10)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7499:37)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7502:32)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+[2m9:22:11 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\ParentPortal.tsx: Expected corresponding JSX closing tag for <main>. (234:10)
+
+[0m [90m 232 |[31m         [33m<[31m[33m/[31m[33mDialogContent[31m[33m>[31m
+ [90m 233 |[31m       [33m<[31m[33m/[31m[33mDialog[31m[33m>[31m
+[31m[1m>[22m[31m[90m 234 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[33m<[31m[33m/[31m[33mmain[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 235 |[31m   )[33m;[31m
+ [90m 236 |[31m }
+ [90m 237 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/ParentPortal.tsx[39m:234:10
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptParserMixin.jsxParseElementAt (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7531:16)
+      at TypeScriptParserMixin.jsxParseElement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7553:17)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7563:19)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:39
+      at TypeScriptParserMixin.tryParse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3816:20)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13841:18)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7783:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8698:28)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8352:23)
+      at TypeScriptParserMixin.parseExprAtom (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7568:20)
+      at TypeScriptParserMixin.parseExprSubscripts (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8087:23)
+      at TypeScriptParserMixin.parseUpdate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8072:21)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:8052:23)
+      at TypeScriptParserMixin.parseMaybeUnary (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13930:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7889:61)
+      at TypeScriptParserMixin.parseExprOps (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7871:23)
+      at TypeScriptParserMixin.parseMaybeConditional (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14139:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7819:21)
+      at TypeScriptParserMixin.tsParseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13852:20)
+      at TypeScriptParserMixin.parseMaybeAssign (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13762:19)
+      at TypeScriptParserMixin.parseExpressionBase (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7767:23)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:39
+      at TypeScriptParserMixin.allowInAnd (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9450:16)
+      at TypeScriptParserMixin.parseExpression (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7763:17)
+      at TypeScriptParserMixin.parseReturnStatement (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10201:28)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9844:21)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13477:18)
+      at TypeScriptParserMixin.parseStatementLike (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9813:17)
+      at TypeScriptParserMixin.parseStatementListItem (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9793:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10376:61)
+      at TypeScriptParserMixin.parseBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10369:10)
+      at TypeScriptParserMixin.parseBlock (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10357:10)
+      at TypeScriptParserMixin.parseFunctionBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9124:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9110:10)
+[2m9:47:27 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\forms.tsx: Identifier 'Megaphone' has already been declared. (8:9)
+
+[0m [90m  6 |[31m [36mimport[31m { [33mTabs[31m[33m,[31m [33mTabsList[31m[33m,[31m [33mTabsTrigger[31m } [36mfrom[31m [32m"@/components/motion/tabs"[31m[33m;[31m
+ [90m  7 |[31m [36mimport[31m { [33mCheckbox[31m } [36mfrom[31m [32m"@/components/motion/checkbox"[31m[33m;[31m
+[31m[1m>[22m[31m[90m  8 |[31m [36mimport[31m { [33mMegaphone[31m[33m,[31m [33mClipboardList[31m } [36mfrom[31m [32m"lucide-react"[31m[33m;[31m
+ [90m    |[31m          [31m[1m^[22m[31m
+ [90m  9 |[31m [36mimport[31m { [33mDEFAULT_ROLES[31m[33m,[31m type [33mDB[31m[33m,[31m type [33mNotice[31m[33m,[31m type [33mStudent[31m } [36mfrom[31m [32m"@/lib/core"[31m[33m;[31m
+ [90m 10 |[31m [36mimport[31m [33m*[31m [36mas[31m [33mOps[31m [36mfrom[31m [32m"@/lib/ops"[31m[33m;[31m
+ [90m 11 |[31m [36mimport[31m { [33mLoaderButton[31m[33m,[31m useBusy } [36mfrom[31m [32m"@/portal/loader-button"[31m[33m;[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/forms.tsx[39m:8:9
+[33m  6  |  import { Tabs, TabsList, TabsTrigger } from "@/components/motion/tabs";
+  7  |  import { Checkbox } from "@/components/motion/checkbox";
+  8  |  import { Megaphone, ClipboardList } from "lucide-react";
+     |                  ^
+  9  |  import { DEFAULT_ROLES, type DB, type Notice, type Student } from "@/lib/core";
+  10 |  import * as Ops from "@/lib/ops";[39m
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptScopeHandler.declareName (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7642:21)
+      at TypeScriptParserMixin.declareNameFromIdentifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4494:16)
+      at TypeScriptParserMixin.checkIdentifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4477:12)
+      at TypeScriptParserMixin.checkLVal (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4424:12)
+      at TypeScriptParserMixin.finishImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11334:10)
+      at TypeScriptParserMixin.parseImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11487:17)
+      at TypeScriptParserMixin.parseImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14272:18)
+      at TypeScriptParserMixin.parseNamedImportSpecifiers (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11466:36)
+      at TypeScriptParserMixin.parseImportSpecifiersAndAfter (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11310:37)
+      at TypeScriptParserMixin.parseImport (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11303:17)
+      at TypeScriptParserMixin.parseImport (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13322:26)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9923:27)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13477:18)
+      at TypeScriptParserMixin.parseStatementLike (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9813:17)
+      at TypeScriptParserMixin.parseModuleItem (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9790:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10376:36)
+      at TypeScriptParserMixin.parseBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10369:10)
+      at TypeScriptParserMixin.parseProgram (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9652:10)
+      at TypeScriptParserMixin.parseTopLevel (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9642:25)
+      at TypeScriptParserMixin.parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14933:25)
+      at TypeScriptParserMixin.parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14250:18)
+      at parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14967:38)
+      at parser (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:261:32)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:223:11)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:189:28
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:113:33
+      at step (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:287:14)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:223:11)
+[2m9:47:39 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: M:\Vs Code\Cô Vân Thông báo\covan-react\src\portal\forms.tsx: Identifier 'Megaphone' has already been declared. (8:9)
+
+[0m [90m  6 |[31m [36mimport[31m { [33mTabs[31m[33m,[31m [33mTabsList[31m[33m,[31m [33mTabsTrigger[31m } [36mfrom[31m [32m"@/components/motion/tabs"[31m[33m;[31m
+ [90m  7 |[31m [36mimport[31m { [33mCheckbox[31m } [36mfrom[31m [32m"@/components/motion/checkbox"[31m[33m;[31m
+[31m[1m>[22m[31m[90m  8 |[31m [36mimport[31m { [33mMegaphone[31m[33m,[31m [33mClipboardList[31m } [36mfrom[31m [32m"lucide-react"[31m[33m;[31m
+ [90m    |[31m          [31m[1m^[22m[31m
+ [90m  9 |[31m [36mimport[31m { [33mDEFAULT_ROLES[31m[33m,[31m type [33mDB[31m[33m,[31m type [33mNotice[31m[33m,[31m type [33mStudent[31m } [36mfrom[31m [32m"@/lib/core"[31m[33m;[31m
+ [90m 10 |[31m [36mimport[31m [33m*[31m [36mas[31m [33mOps[31m [36mfrom[31m [32m"@/lib/ops"[31m[33m;[31m
+ [90m 11 |[31m [36mimport[31m { [33mLoaderButton[31m[33m,[31m useBusy } [36mfrom[31m [32m"@/portal/loader-button"[31m[33m;[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/portal/forms.tsx[39m:8:9
+[33m  6  |  import { Tabs, TabsList, TabsTrigger } from "@/components/motion/tabs";
+  7  |  import { Checkbox } from "@/components/motion/checkbox";
+  8  |  import { Megaphone, ClipboardList } from "lucide-react";
+     |                  ^
+  9  |  import { DEFAULT_ROLES, type DB, type Notice, type Student } from "@/lib/core";
+  10 |  import * as Ops from "@/lib/ops";[39m
+      at constructor (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:3450:19)
+      at TypeScriptScopeHandler.declareName (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:7642:21)
+      at TypeScriptParserMixin.declareNameFromIdentifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4494:16)
+      at TypeScriptParserMixin.checkIdentifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4477:12)
+      at TypeScriptParserMixin.checkLVal (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:4424:12)
+      at TypeScriptParserMixin.finishImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11334:10)
+      at TypeScriptParserMixin.parseImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11487:17)
+      at TypeScriptParserMixin.parseImportSpecifier (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14272:18)
+      at TypeScriptParserMixin.parseNamedImportSpecifiers (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11466:36)
+      at TypeScriptParserMixin.parseImportSpecifiersAndAfter (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11310:37)
+      at TypeScriptParserMixin.parseImport (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:11303:17)
+      at TypeScriptParserMixin.parseImport (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13322:26)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9923:27)
+      at TypeScriptParserMixin.parseStatementContent (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:13477:18)
+      at TypeScriptParserMixin.parseStatementLike (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9813:17)
+      at TypeScriptParserMixin.parseModuleItem (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9790:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10376:36)
+      at TypeScriptParserMixin.parseBlockBody (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:10369:10)
+      at TypeScriptParserMixin.parseProgram (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9652:10)
+      at TypeScriptParserMixin.parseTopLevel (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:9642:25)
+      at TypeScriptParserMixin.parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14933:25)
+      at TypeScriptParserMixin.parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14250:18)
+      at parse (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\parser\lib\index.js:14967:38)
+      at parser (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:261:32)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:223:11)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:189:28
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:113:33
+      at step (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:287:14)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\gensync\index.js:223:11)
+[2m11:56:25 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Can't resolve './theme-google-education.css' in 'M:\Vs Code\Cô Vân Thông báo\covan-react\src'[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/index.css[39m
+      at finishWithoutResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1088:18)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1184:13
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:51:15
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:34:9
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:40:14
+      at _next0 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:70:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:32:8
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\NextPlugin.js:29:14
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\AppendPlugin.js:38:14
+      at _next1 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:71:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+[2m11:56:31 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Can't resolve './theme-google-education.css' in 'M:\Vs Code\Cô Vân Thông báo\covan-react\src'[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/index.css[39m
+      at finishWithoutResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1088:18)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1184:13
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:51:15
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:34:9
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:40:14
+      at _next0 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:70:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:32:8
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\NextPlugin.js:29:14
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\AppendPlugin.js:38:14
+      at _next1 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:71:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+[2m11:56:53 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Can't resolve './theme-google-education.css' in 'M:\Vs Code\Cô Vân Thông báo\covan-react\src'[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/index.css[39m
+      at finishWithoutResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1088:18)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1184:13
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:51:15
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:34:9
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:40:14
+      at _next0 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:70:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:32:8
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\NextPlugin.js:29:14
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\AppendPlugin.js:38:14
+      at _next1 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:71:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+[2m11:57:29 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Can't resolve './theme-google-education.css' in 'M:\Vs Code\Cô Vân Thông báo\covan-react\src'[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36mM:/Vs Code/Cô Vân Thông báo/covan-react/src/index.css[39m
+      at finishWithoutResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1088:18)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1184:13
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:67:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:94:43
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:51:15
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\DirectoryExistsPlugin.js:34:9
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:40:14
+      at _next0 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:70:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:46:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
+      at SyncAsyncFileSystemDecorator.stat (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:86:34)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:32:8
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\NextPlugin.js:29:14
+      at Hook.eval [as callAsync] (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:11:1)
+      at Resolver.doResolve (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1281:17)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\AppendPlugin.js:38:14
+      at _next1 (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:36:1)
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:71:21)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\Resolver.js:1284:6
+      at eval (eval at create (M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\tapable\lib\HookCodeFactory.js:159:10), <anonymous>:21:1)
+      at M:\Vs Code\Cô Vân Thông báo\covan-react\node_modules\enhanced-resolve\lib\FileExistsPlugin.js:49:14
