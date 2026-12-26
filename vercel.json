@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix covan-react install",
+  "buildCommand": "npm --prefix covan-react run build",
+  "outputDirectory": "covan-react/dist"
+}
