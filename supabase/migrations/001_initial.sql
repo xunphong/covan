@@ -82,6 +82,11 @@ alter table homework enable row level security;
 -- trình duyệt, chưa có đăng nhập Supabase Auth. Vì vậy các bảng dữ liệu lớp tạm
 -- mở quyền cho khóa anon để ứng dụng đọc/ghi được. Không nên lưu dữ liệu thật
 -- nhạy cảm cho tới khi có đăng nhập và RPC riêng cho phụ huynh.
+-- Cấp quyền bảng cho khóa anon/authenticated (RLS sẽ lọc tiếp).
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to anon, authenticated;
+alter default privileges in schema public grant select, insert, update, delete on tables to anon, authenticated;
+
 drop policy if exists profiles_teacher_own on profiles;
 create policy profiles_teacher_own on profiles for all to authenticated
   using ( auth.uid() = id ) with check ( auth.uid() = id );

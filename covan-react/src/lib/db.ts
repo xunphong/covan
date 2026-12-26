@@ -4,14 +4,12 @@
 import { seedDB } from "@/lib/seed";
 export { seedDB } from "@/lib/seed";
 import type { DB, Student, Parent, Notice, Response, Homework } from "@/lib/core";
-import { supabase, getTeacherSession, signOutTeacher } from "@/lib/supabase";
+import { supabase, isSupabaseConfigured, getTeacherSession, signOutTeacher } from "@/lib/supabase";
 
 export const KEY = "co_van_2c1_v2";
 export const uid = (p: string) => p + "_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
-const SUPABASE_READY = Boolean(
-  import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY
-);
+const SUPABASE_READY = isSupabaseConfigured;
 // ---------- Helper: map snake_case DB row → camelCase model ----------
 
 const toStudent = (row: any): Student => ({
@@ -197,7 +195,7 @@ export async function saveDBSupabase(d: DB): Promise<void> {
 
   const insert = async (table: string, rows: any[]) => {
     if (!rows.length) return;
-    const { error } = await supabase.from(table).insert(rows);
+    const { error } = await supabase.from(table).upsert(rows);
     if (error) throw new Error(`insert ${table}: ${error.message}`);
   };
 
