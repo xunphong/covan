@@ -192,7 +192,7 @@ export default function ParentPortal({ db, token, commit, notify }: Props) {
           </form>
         </CardContent></Card>
       ) : (
-        <Card className={`mb-4 ${panel}`}><CardContent className="flex items-center gap-3">
+        <Card className={`mb-4 ${panel}`}><CardContent className="flex items-start gap-3 sm:items-center">
           <Avatar name={student.fullName} photo={student.photo} size="xl" />
           <ParentContact db={db} student={student} />
         </CardContent></Card>

@@ -65,14 +65,14 @@ export function ParentContact({ db, student }: { db: DB; student: Student }) {
           >
             <ul className="mt-2 grid gap-2">
               {parents.map((p) => (
-                <li key={p.id} className="flex items-center justify-between gap-3 rounded-xl border bg-card px-3.5 py-2.5">
+                <li key={p.id} className="flex flex-col gap-2 rounded-xl border bg-card px-3.5 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
                   <div className="min-w-0">
                     <div className="text-xs text-muted-foreground">{label(p)}</div>
                     <div className="truncate text-sm font-medium">{p.fullName}</div>
                   </div>
                   <a
                     href={`tel:${normPhone(p.phone)}`}
-                    className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-3.5 py-2 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+                    className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-full bg-primary px-3.5 py-2 text-sm font-semibold text-primary-foreground transition hover:opacity-90 sm:w-auto"
                   >
                     <SolidPhoneIcon size={16} className="text-white" />
                     {p.phone}
